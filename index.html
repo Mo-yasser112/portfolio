@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mohamed Yasser — Cyber Security Engineer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styel.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <h1 class="logo">MY</h1>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="toggle-theme" onclick="toggleTheme()">🌙</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero container">
+    <div class="hero-text">
+      <h2>Hi, I'm <span class="highlight">Mohamed Yasser</span></h2>
+      <h3>Cyber Security Engineer</h3>
+      <p>I specialize in networking, security operations, and building secure systems. Passionate about incident response, vulnerability assessment, and problem solving.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="CV.pdf" target="_blank" class="btn outline">Download CV</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <!-- Replace with your profile image -->
+      <img src="mohamed.jpg" alt="Profile Image" />
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="projects container">
+    <h2>Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <img src="OIP.webp" alt="Project 1" />
+        <h3>Network Monitoring Dashboard</h3>
+        <p>Interactive dashboard to visualize network traffic, bandwidth usage, and device status.</p>
+      </div>
+      <div class="card">
+        <img src="download.webp" alt="Project 2" />
+        <h3>Vulnerability Assessment Report</h3>
+        <p>Comprehensive vulnerability report with CVSS scoring, risk analysis, and remediation plan.</p>
+      </div>
+      <div class="card">
+        <img src="download (1).webp" alt="Project 3" />
+        <h3>Incident Response Playbook</h3>
+        <p>Step-by-step IR playbook for SOC teams to handle and mitigate security incidents.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about container">
+    <h2>About Me</h2>
+    <div class="about-card">
+      <p>
+        I am a Computer Science student and Cyber Security Engineer with skills in networking and security operations.
+        Certified in CCNA and CyberOps, I focus on practical learning, technical reporting, and applying solutions that enhance security posture.
+      </p>
+      <ul>
+        <li>✅ Skills: CCNA, Cyber Ops, Networking, HTML, CSS</li>
+        <li>🌍 Languages: Arabic (native), English (fluent)</li>
+        <li>🎯 Goal: Building expertise in penetration testing and SOC operations</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact container">
+    <h2>Contact Me</h2>
+    <div class="contact-grid">
+      <form onsubmit="handleSubmit(event)">
+        <label for="name">Name</label>
+        <input id="name" type="text" required placeholder="Your Name" />
+        <label for="email">Email</label>
+        <input id="email" type="email" required placeholder="you@example.com" />
+        <label for="message">Message</label>
+        <textarea id="message" required placeholder="Your message here..."></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p>Email: <span id="email-text">mohamedyasserhamouda@gmail.com</span></p>
+        <p>Phone: 01001076550</p>
+        <div class="social">
+          <a href="https://www.linkedin.com/in/mohamed-yasser-a396863503" target="_blank">LinkedIn</a>
+          <a href="#">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Mohamed Yasser — All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
